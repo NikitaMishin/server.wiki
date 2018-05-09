@@ -16,6 +16,10 @@ Type: `GET`
 
     "bio": "bla",  
 
+    "global_rating": 4,
+
+    "popularity": 3
+
     "user": {
         "username": "sokolov_yas",
         "email": "",
