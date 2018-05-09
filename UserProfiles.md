@@ -1,13 +1,16 @@
 
  `/w1.0/user_profiles/id`  
-Get user profile by id
-Type: GET
-`{
-    "url": "serverpath/w1.0/user_profiles/3/",  
+Get user profile by id  
 
-    "birth_date": "2018-05-09",  
+Type: `GET`  
 
-    "image": "serverpath/media/user_profile_image/3/Screenshot_from_2017-12-24_12-56-45.png",  
+{
+ 
+    "url": "serverpath/w1.0/user_profiles/3/",
+
+     "birth_date": "2018-05-09",
+  
+     "image": "serverpath/media/user_profile_image/3/Screenshot_from_2017-12-24_12-56-45.png",  
 
     "gender": "U",  
 
@@ -19,4 +22,4 @@ Type: GET
         "last_name": "Соколов",
         "first_name": "Ярослав"
     }
-}`
+}
