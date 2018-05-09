@@ -1,6 +1,6 @@
 # Api 
 
-  `w1.0/register/`   
+  `auth/register/`   
 Тип : `POST`  
 Пример запроса :
 
@@ -22,7 +22,7 @@ Media type: application/json
 
 
 ***
- `/auth-jwt/`  
+ `auth/auth-jwt/`  
 
 API View that receives a POST with a user's username and password.
 Returns a JSON Web Token that can be used for authenticated requests.
@@ -51,7 +51,7 @@ API View that returns a refreshed token (with new expiration) based on existing 
 Pass vk token to authorize and register
 
 ***
- `auth-jwt-verify` 
+ `auth/auth-jwt-verify` 
 
 API View that checks the veracity of a token, returning the token if it is valid.
 
