@@ -1,1 +1,1 @@
-Welcome to the server wiki!
+You could see api in `http://hserver.leningradskaya105.ru:6379/w1.0/`
