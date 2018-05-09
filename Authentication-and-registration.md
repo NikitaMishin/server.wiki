@@ -46,7 +46,9 @@ Return :
 API View that returns a refreshed token (with new expiration) based on existing token
 
 ***
-  `auth/auth-by-access-token`
+`serverpath/auth/auth-by-access-token/vk-oauth2/`  
+
+Pass vk token to authorize and register
 
 ***
  `auth-jwt-verify` 
